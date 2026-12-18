@@ -1,0 +1,10 @@
+
+INVESTMENT CONFIRMATION
+
+Name: Hasib
+Email: cse12005033brur@gmail.com
+Company: Tesla
+Amount: 500.0 USD
+Payment Method: Mobile Banking
+Status: SUCCESS
+Date: 2026-10-27 19:17:07.624539
